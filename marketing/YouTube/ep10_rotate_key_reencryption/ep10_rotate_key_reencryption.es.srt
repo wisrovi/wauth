@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,553
+¿Rotar la clave maestra significa descifrar y reescribir todo a mano?
+
+2
+00:00:07,773 --> 00:00:15,102
+Con Dual Driver listo en el episodio anterior, hoy rotamos claves criptográficas.
+
+3
+00:00:15,322 --> 00:00:21,125
+rotate_key() re-cifra automáticamente todos los secretos de la bóveda.
+
+4
+00:00:21,345 --> 00:00:26,808
+pip install wauth  |  Ep. 11/40: Snapshots cifrados con backup y restore

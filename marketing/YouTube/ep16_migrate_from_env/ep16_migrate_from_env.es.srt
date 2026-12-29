@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,487
+¿Tienes decenas de claves en un .env legado y no sabes cómo migrar?
+
+2
+00:00:06,707 --> 00:00:12,179
+Cerramos la segunda temporada viendo la migración práctica desde .env.
+
+3
+00:00:12,399 --> 00:00:18,427
+La suite examples/11 migration from env muestra la transición paso a paso.
+
+4
+00:00:18,647 --> 00:00:24,525
+pip install wauth  |  Temporada 3 · Ep. 17/40: Múltiples bóvedas aisladas

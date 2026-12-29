@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,505
+¿Cómo mueves una bóveda machine-locked de un host a otro de forma segura?
+
+2
+00:00:05,725 --> 00:00:11,155
+Tras rotar claves, hoy exportamos e importamos snapshots cifrados.
+
+3
+00:00:11,375 --> 00:00:16,987
+Backup y restore exportan e importan snapshots cifrados entre máquinas.
+
+4
+00:00:17,207 --> 00:00:22,669
+pip install wauth  |  Ep. 12/40: API asíncrona para FastAPI y asyncio

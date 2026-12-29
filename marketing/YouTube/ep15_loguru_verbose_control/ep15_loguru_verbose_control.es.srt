@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,847
+¿Tus logs filtran trazas de depuración cuando solo quieres errores críticos?
+
+2
+00:00:06,067 --> 00:00:10,334
+Con TOML cubierto, hoy controlamos el nivel de diagnóstico.
+
+3
+00:00:10,554 --> 00:00:18,395
+set_verbose(False) es el valor por defecto: silencia debug/info manteniendo errores.
+
+4
+00:00:18,615 --> 00:00:25,421
+pip install wauth  |  Ep. 16/40: Migrar desde archivos .env a WAuth
