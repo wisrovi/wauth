@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,727
+¿Cómo se ven todas las piezas de WAuth trabajando juntas?
+
+2
+00:00:04,947 --> 00:00:09,630
+Tras comparar seguridad, hoy vemos la integración completa.
+
+3
+00:00:09,850 --> 00:00:17,275
+examples/21 complete reúne bóveda, TTL, rotación, backup y verificación.
+
+4
+00:00:17,495 --> 00:00:21,901
+pip install wauth  |  Ep. 24/40: 138 tests reales en 4.19 segundos

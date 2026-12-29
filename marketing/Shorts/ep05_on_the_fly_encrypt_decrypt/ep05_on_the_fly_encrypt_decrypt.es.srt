@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,793
+¿Necesitas cifrar un payload temporal sin persistirlo en SQLite?
+
+2
+00:00:06,013 --> 00:00:13,332
+Tras guardar archivos en Ep. 4, hoy usamos cifrado directo en memoria.
+
+3
+00:00:13,552 --> 00:00:21,254
+encrypt() y decrypt() protegen datos manualmente usando CryptoEngine sin tocar disco.
+
+4
+00:00:21,474 --> 00:00:33,476
+pip install wauth  |  Ep. 6/40: Expiración automática con TTL

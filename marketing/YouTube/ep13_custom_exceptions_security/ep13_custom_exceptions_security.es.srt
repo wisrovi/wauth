@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,649
+¿Intentar borrar un secreto inexistente o descifrar con clave errónea falla sin aviso?
+
+2
+00:00:07,869 --> 00:00:13,203
+Con la interfaz asíncrona lista, hoy blindamos el manejo de errores.
+
+3
+00:00:13,423 --> 00:00:27,205
+WAuth define DecryptionError, KeyNotFoundError, VaultError, BackupError y RestoreError.
+
+4
+00:00:27,425 --> 00:00:33,261
+pip install wauth  |  Ep. 14/40: Configuración declarativa con TOML

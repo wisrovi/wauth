@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,281
+¿Pasas rutas de bóveda y opciones por argumentos en cada módulo?
+
+2
+00:00:05,501 --> 00:00:10,739
+Tras excepciones tipadas, hoy configuramos WAuth vía TOML.
+
+3
+00:00:10,959 --> 00:00:17,968
+WAuth soporta archivos de configuración TOML usando tomllib estándar.
+
+4
+00:00:18,188 --> 00:00:24,397
+pip install wauth  |  Ep. 15/40: Logging estructurado con Loguru y set_verbose

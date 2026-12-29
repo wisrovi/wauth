@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,751
+¿Mezclas secretos de staging, testing y producción en el mismo archivo?
+
+2
+00:00:05,971 --> 00:00:12,094
+Arranca la tercera temporada con multi-bóveda y CI/CD en WAuth.
+
+3
+00:00:12,314 --> 00:00:17,925
+examples/12 multiple vaults separa credenciales por entorno o cliente.
+
+4
+00:00:18,145 --> 00:00:24,035
+pip install wauth  |  Ep. 18/40: Mejores prácticas de seguridad

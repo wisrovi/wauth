@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,793
+¿Quieres guardar o leer un secreto sin instanciar clases manualmente?
+
+2
+00:00:06,013 --> 00:00:15,796
+En Ep. 1 vimos WAuth(); hoy usamos los atajos funcionales de wauth/__init__.py.
+
+3
+00:00:16,016 --> 00:00:23,718
+wauth expone set(), get(), delete() y list_keys() directamente.
+
+4
+00:00:23,938 --> 00:00:39,929
+pip install wauth  |  Ep. 3/40: Auto-JSON para diccionarios y listas

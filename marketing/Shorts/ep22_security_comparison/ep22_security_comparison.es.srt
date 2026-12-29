@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,559
+¿Qué riesgo real asumes al dejar claves en texto plano frente a Fernet?
+
+2
+00:00:05,779 --> 00:00:10,323
+Con operaciones bulk listas, hoy comparamos posturas de seguridad.
+
+3
+00:00:10,543 --> 00:00:16,347
+examples/20 security comparison contrasta enfoques en código real.
+
+4
+00:00:16,567 --> 00:00:22,541
+pip install wauth  |  Ep. 23/40: Ejemplo completo end-to-end (Suite 21)
