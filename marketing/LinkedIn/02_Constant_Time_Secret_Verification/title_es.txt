@@ -1,0 +1,1 @@
+Verifica sin exponer: Autenticación en tiempo constante con valid().
