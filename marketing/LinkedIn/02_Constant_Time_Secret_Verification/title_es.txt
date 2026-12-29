@@ -1,1 +1,1 @@
-Verifica sin exponer: Autenticación en tiempo constante con valid().
+Verificación de Secretos en Tiempo Constante Sin Exponer Valores en Python con WAuth
