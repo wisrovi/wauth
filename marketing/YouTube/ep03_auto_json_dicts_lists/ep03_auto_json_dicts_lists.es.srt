@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,612
+¿Serializas manualmente tus configuraciones JSON antes de cifrarlas?
+
+2
+00:00:05,832 --> 00:00:13,673
+Tras la API funcional (Ep. 2), hoy guardamos estructuras completas cifradas.
+
+3
+00:00:13,893 --> 00:00:24,379
+WAuth.encrypt() y decrypt() serializan automáticamente dict y list con Fernet.
+
+4
+00:00:24,599 --> 00:00:36,889
+pip install wauth  |  Ep. 4/40: Almacenamiento de archivos .pem y certificados

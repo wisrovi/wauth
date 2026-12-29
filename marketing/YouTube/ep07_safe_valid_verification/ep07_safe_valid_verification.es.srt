@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,668
+¿Descifras y comparas secretos en texto plano por toda tu aplicación?
+
+2
+00:00:06,888 --> 00:00:14,079
+Tras TTL en Ep. 6, hoy validamos credenciales sin revelar el secreto.
+
+3
+00:00:14,299 --> 00:00:20,603
+valid() y async_valid() comprueban coincidencia sin exponer el valor real.
+
+4
+00:00:20,823 --> 00:00:35,663
+pip install wauth  |  Ep. 8/40: Persistencia SQLite respaldada por wsqlite

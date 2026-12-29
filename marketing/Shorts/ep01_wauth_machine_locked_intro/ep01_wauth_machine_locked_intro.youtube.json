@@ -1,0 +1,34 @@
+{
+  "episode": "Serie WAuth  |  T1 · Ep. 1/40",
+  "youtube_title": "Adiós .env en Texto Plano con WAuth (Serie WAuth  |  T1 · Ep. 1/40) #Shorts",
+  "cohost_voice": "Sofia Hellen",
+  "primary_voice": "Arquitecto (XTTS-v2 Studio)",
+  "evidence_ids": "EV-WA-001, EV-WA-003, EV-WA-006",
+  "tags": [
+    "python",
+    "wauth",
+    "security",
+    "fernet",
+    "Shorts"
+  ],
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "ACTO 1  |  HOOK"
+    },
+    {
+      "time": "00:08",
+      "title": "ACTO 2  |  RECAP & CONTEXTO"
+    },
+    {
+      "time": "00:19",
+      "title": "ACTO 3  |  SOLUCIÓN & DATOS"
+    },
+    {
+      "time": "00:32",
+      "title": "ACTO 4  |  PRUEBA & SIGUIENTE"
+    }
+  ],
+  "pinned_comment": "Prueba WAuth en 10s: pip install wauth — Repo MIT: https://github.com/wisrovi/wauth",
+  "render_status": "RENDERED_STUDIO_XTTS_2VOICE"
+}

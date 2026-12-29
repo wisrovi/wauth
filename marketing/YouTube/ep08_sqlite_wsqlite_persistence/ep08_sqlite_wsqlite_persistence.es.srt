@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,889
+¿Por qué WAuth no necesita un servidor daemon externo para persistir?
+
+2
+00:00:06,109 --> 00:00:15,209
+Cerramos Temporada 1 tras valid() (Ep. 7) viendo la capa de almacenamiento.
+
+3
+00:00:15,429 --> 00:00:25,403
+WAuth guarda SecretModel validado con Pydantic v2 en SQLite usando wsqlite.
+
+4
+00:00:25,623 --> 00:00:38,147
+pip install wauth  |  Temporada 2 · Ep. 9/40: Dual Driver con Docker /run/secrets

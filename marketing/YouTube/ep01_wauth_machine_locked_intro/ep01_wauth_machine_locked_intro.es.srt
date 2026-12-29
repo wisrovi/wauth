@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,831
+¿Sigues guardando API keys y tokens en archivos .env sin cifrar en el servidor?
+
+2
+00:00:08,051 --> 00:00:19,145
+Arranca la serie WAuth v0.5.0 LTS: bóveda cifrada con Fernet ligada a tu máquina.
+
+3
+00:00:19,365 --> 00:00:31,995
+WAuth cifra secretos con clave de 32 bytes derivada de SHA-256 y SQLite vía wsqlite.
+
+4
+00:00:32,215 --> 00:00:49,657
+pip install wauth  |  Ep. 2/40: API funcional de 1 línea con wauth.set y get
