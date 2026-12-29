@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,463
+¿Necesitas importar o rotar lotes completos de credenciales?
+
+2
+00:00:05,683 --> 00:00:11,667
+Tras CI/CD, hoy vemos carga masiva de secretos.
+
+3
+00:00:11,887 --> 00:00:17,595
+examples/16 bulk operations optimiza flujos con múltiples claves.
+
+4
+00:00:17,815 --> 00:00:23,416
+pip install wauth  |  Ep. 22/40: Comparativa de seguridad frente a texto plano

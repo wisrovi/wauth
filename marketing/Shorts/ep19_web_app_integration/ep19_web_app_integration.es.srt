@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,631
+¿Cómo inyectas secretos cifrados al arrancar una API web?
+
+2
+00:00:04,851 --> 00:00:10,046
+Tras buenas prácticas, hoy conectamos WAuth a web apps.
+
+3
+00:00:10,266 --> 00:00:18,245
+examples/14 web app integration muestra carga segura de credenciales.
+
+4
+00:00:18,465 --> 00:00:24,301
+pip install wauth  |  Ep. 20/40: Secretos seguros en pipelines CI/CD

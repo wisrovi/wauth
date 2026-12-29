@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,697
+¿Tu librería de secretos ha pasado análisis estático de seguridad?
+
+2
+00:00:05,917 --> 00:00:12,137
+Con multi-bóvedas listas, hoy auditamos la seguridad de WAuth.
+
+3
+00:00:12,357 --> 00:00:21,499
+WAuth reporta Bandit scan con 0 hallazgos medium/high en SECURITY.md.
+
+4
+00:00:21,719 --> 00:00:26,947
+pip install wauth  |  Ep. 19/40: Integración en aplicaciones web

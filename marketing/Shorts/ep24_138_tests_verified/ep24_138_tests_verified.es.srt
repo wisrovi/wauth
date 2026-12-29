@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,649
+¿Cuántas librerías de seguridad ejecutan 138 tests en 4 segundos sin mocks externos?
+
+2
+00:00:07,869 --> 00:00:11,859
+Cerramos la tercera temporada auditando toda la suite de tests.
+
+3
+00:00:12,079 --> 00:00:25,073
+PYTHONPATH=. pytest -q --tb=no ejecuta 8 archivos de test: 138 passed in 4.19s.
+
+4
+00:00:25,293 --> 00:00:30,947
+pip install wauth  |  Temporada 4 · Ep. 25/40: Anatomía de CryptoEngine
