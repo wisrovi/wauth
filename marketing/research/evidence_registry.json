@@ -1,0 +1,98 @@
+{
+  "repository": "wauth",
+  "version": "0.5.0",
+  "lts": true,
+  "verified_at": "2026-12-29",
+  "evidences": [
+    {
+      "id": "EV-WA-001",
+      "claim": "wauth v0.5.0 (__lts__ = True) es open source bajo licencia MIT, compatible con Python >=3.9 y empaquetado con hatchling",
+      "value": "v0.5.0 LTS | MIT | Python >=3.9",
+      "source": "pyproject.toml & wauth/__init__.py",
+      "location": "pyproject.toml#L1-L26, wauth/__init__.py#L57-L58",
+      "type": "manifest_and_source",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-002",
+      "claim": "4 dependencias runtime en pyproject.toml: cryptography>=41.0.0, wsqlite>=0.1.0, pydantic>=2.0.0, loguru>=0.7.0",
+      "value": "4 runtime deps (cryptography, wsqlite, pydantic, loguru)",
+      "source": "pyproject.toml",
+      "location": "pyproject.toml#L36-L41",
+      "type": "manifest",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-003",
+      "claim": "API pública en wauth/__init__.py: WAuth, CryptoEngine, LocalDriver, SecretModel, Vault, set, set_file, get, valid, delete, list_keys, encrypt, decrypt, WAuthError, set_verbose, get_verbose",
+      "value": "WAuth + Functional API + Vault + CryptoEngine",
+      "source": "wauth/__init__.py",
+      "location": "wauth/__init__.py#L36-L55",
+      "type": "source_code",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-004",
+      "claim": "Cifrado Fernet (AES-128-CBC + HMAC vía cryptography) con clave de 32 bytes derivada de SHA-256 del machine ID con salt, más cifrado on-the-fly encrypt() y decrypt()",
+      "value": "Fernet + SHA-256 machine-derived key + encrypt/decrypt",
+      "source": "README.md",
+      "location": "README.md#L25-L31",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-005",
+      "claim": "Persistencia en SQLite mediante wsqlite, soporte Docker Secrets (/run/secrets) con arquitectura dual driver, archivos (.pem/.key), rotación rotate_key(), TTL y backup/restore",
+      "value": "SQLite (wsqlite) + Docker /run/secrets + rotate_key + TTL",
+      "source": "README.md",
+      "location": "README.md#L28-L35",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-006",
+      "claim": "Suite pytest ejecutada directamente con PYTHONPATH=. pytest -q --tb=no: 138 passed in 4.19s (0 fallos en 8 archivos de test)",
+      "value": "138 passed in 4.19s (0 failed)",
+      "source": "pytest",
+      "location": "test/",
+      "type": "test_run",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-007",
+      "claim": "Calidad y seguridad documentada en README.md: Pylint >= 9.5, 98% test coverage, Bandit scan con 0 hallazgos medium/high (SECURITY.md)",
+      "value": "Pylint >= 9.5 | 98% coverage | Bandit 0 med/high",
+      "source": "README.md & SECURITY.md",
+      "location": "README.md#L41-L42",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-008",
+      "claim": "Soporte asíncrono (async_set, async_get, async_delete, async_backup, async_restore, async_valid) y verificación sin exponer valor (valid, async_valid)",
+      "value": "Async API + Constant/Safe valid()",
+      "source": "README.md",
+      "location": "README.md#L35-L36",
+      "type": "documentation",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-009",
+      "claim": "23 directorios de ejemplos reproducibles en examples/ (desde 00 base hasta 22 encript - decript)",
+      "value": "23 example suites",
+      "source": "examples/",
+      "location": "examples/",
+      "type": "examples",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WA-010",
+      "claim": "Límite arquitectónico inherente al diseño machine-locked: la clave derivada del machine ID vincula la bóveda a la máquina local (requiere backup/restore o rotate_key para migrar entre hosts)",
+      "value": "Machine-locked scope (single-host vault + backup/restore)",
+      "source": "README.md",
+      "location": "README.md#L13-L35",
+      "type": "architectural_scope",
+      "status": "VERIFIED"
+    }
+  ]
+}
